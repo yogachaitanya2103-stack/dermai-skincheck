@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "benign",
+    "malignant"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "model_type": "MobileNetV2",
+  "dataset": "HAM10000 (binary: melanoma vs benign)"
+}
